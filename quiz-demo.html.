@@ -1,0 +1,13 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <title>Bài tập trắc nghiệm mẫu</title>
+</head>
+<body>
+  <h2>Câu hỏi mẫu: 15 + 27 = ?</h2>
+  <button onclick="alert('Đúng rồi! Giỏi lắm.')">42</button>
+  <button onclick="alert('Chưa đúng, thử lại nhé!')">41</button>
+  <button onclick="alert('Chưa đúng, thử lại nhé!')">43</button>
+</body>
+</html>
